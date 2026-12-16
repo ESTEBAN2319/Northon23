@@ -1,1 +1,8 @@
 node_modules
+dist
+.vercel
+
+# Secretos: nunca subir a GitHub
+.env
+.env.*
+!.env.example
